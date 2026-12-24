@@ -1,0 +1,12 @@
+<!doctype html>
+<!-- ЛР5. Компоненты JavaScript. Сичкар Савелий Александрович, ИВТ-6 -->
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Компоненты JavaScript</title>
+<link rel="stylesheet" href="style.css"></head>
+<body><header><nav>WEB / 05 · Вариант 9</nav></header><main><h1>Компоненты JavaScript</h1><div class="grid"><section id="c1"><h2>Счётчик кликов</h2><output>0</output><button>Добавить</button> <button>Сброс</button></section>
+<section id="c3"><h2>Обратный отсчёт</h2><label>Секунды <input type="number" value="60" min="1" max="86400" required></label><output>01:00</output><button>Старт</button> <button>Сброс</button></section>
+<section id="c6"><h2>Модальное окно</h2><button>Открыть окно</button><dialog><h2>Подтверждение</h2><p>Завершить просмотр?</p><form method="dialog"><button>Закрыть</button></form></dialog></section>
+<section id="c8"><h2>Вкладки</h2><div class="row"><button>HTML</button><button>CSS</button><button>JS</button></div><output></output></section>
+<section id="c12"><h2>Уведомление</h2><button>Показать</button><output role="status" hidden style="position:fixed;bottom:18px;left:5%;background:#164f42;color:white;padding:16px;border-radius:12px;z-index:5">Настройки сохранены</output></section>
+<section id="c16"><h2>Выпадающее меню</h2><button aria-expanded="false">Разделы ▾</button><div hidden><a href="#c1">Счётчик</a> · <a href="#c3">Таймер</a> · <a href="#c17">Оценка</a></div></section>
+<section id="c17"><h2>Оценка</h2><button style="padding:5px;background:none;color:#aab5c2;font-size:30px" aria-label="1 из 5">★</button><button style="padding:5px;background:none;color:#aab5c2;font-size:30px" aria-label="2 из 5">★</button><button style="padding:5px;background:none;color:#aab5c2;font-size:30px" aria-label="3 из 5">★</button><button style="padding:5px;background:none;color:#aab5c2;font-size:30px" aria-label="4 из 5">★</button><button style="padding:5px;background:none;color:#aab5c2;font-size:30px" aria-label="5 из 5">★</button><output>Нет оценки</output></section>
+</div></main><script src="components.js"></script></body></html>
